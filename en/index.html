@@ -69,6 +69,14 @@ ul.tick li b{color:var(--navy)}
 .note{border-left:3px solid var(--red);background:var(--soft);padding:16px 20px;font-size:.92rem;color:var(--ink);margin:22px 0}
 footer{background:var(--navy);color:#8fa0c0;font-size:.78rem;text-align:center;padding:26px 24px;line-height:1.8}
 footer a{color:#c9d2e4;text-decoration:none}
+.motto{background:var(--navy);color:#fff;padding:46px 24px 50px}
+.motto .in{max-width:1060px;margin:0 auto}
+.motto .lbl{display:inline-block;font-size:.72rem;letter-spacing:.14em;color:#c9d1e3;border-bottom:2px solid var(--red);padding-bottom:6px;margin-bottom:22px}
+.motto ol{list-style:none;counter-reset:m;max-width:780px}
+.motto li{counter-increment:m;position:relative;padding:0 0 14px 46px;font-size:1.06rem;line-height:1.55}
+.motto li:last-child{padding-bottom:0}
+.motto li::before{content:counter(m);position:absolute;left:0;top:.1em;width:28px;height:28px;border:1px solid #5d6c94;color:#c9d1e3;font-size:.8rem;line-height:26px;text-align:center}
+@media(max-width:760px){.motto li{font-size:.98rem;padding-left:40px}}
 @media(max-width:760px){.split{grid-template-columns:1fr}.hero h1{font-size:1.45rem}}
 </style></head><body>
 <nav class="nav"><div class="in">
@@ -84,6 +92,17 @@ footer a{color:#c9d2e4;text-decoration:none}
 <div class="btns"><a class="btn red" href="submit.html">Submit a case</a>
 <a class="btn line" href="about.html">About us</a></div>
 </div></header>
+<section class="motto"><div class="in">
+<span class="lbl">OUR MOTTO</span>
+<ol>
+<li>To start something of your own is solitary work. At its heart, you need no one.</li>
+<li>Whatever you start, others will find it and want it.</li>
+<li>So you have to share it. The scale comes from that pressure, not from your ambition.</li>
+<li>Then, whatever you do, hire people, give some of it away, or refuse, you will be the one blamed.</li>
+<li>Someone who has never started anything can always start. The entrepreneur has no way out.</li>
+<li>These are facts. They accuse no one.</li>
+</ol>
+</div></section>
 <section class="wrap">
 <h2 class="sec">What we do</h2>
 <div class="cards">
